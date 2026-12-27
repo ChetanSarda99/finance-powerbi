@@ -72,7 +72,7 @@ finance-powerbi/
 ├── deneb/             # 9 IBCS Deneb specs (8 Vega-Lite + 1 Vega Sankey) + reusable prompt + theme
 ├── docs/              # measures.md, model diagram, build-on-mac-online.md, data-sources.md
 ├── pbip/              # Power BI project (web-authored)
-├── tests/             # reconciliation + spec checks (run green in CI)
+├── tests/             # reconciliation + spec checks (run them with pytest)
 └── README.md
 ```
 
