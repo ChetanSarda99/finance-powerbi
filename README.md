@@ -92,4 +92,3 @@ City of Vancouver Open Data - capital project budget + multi-year capital plan, 
 ## Links
 
 - Portfolio write-up (Notion): https://www.notion.so/3731d7ee04a181e6be67c20779c13957
-- Power BI Service public link: _to be published at ship (2026-06-25)_
