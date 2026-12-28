@@ -25,7 +25,7 @@ Most entry-level BI portfolios are a sales dashboard. That does not demonstrate 
 
 ## The data - real public money, not a toy dataset
 
-The City of Vancouver Open Data portal publishes its capital project budget and multi-year capital plan as CSVs under the Open Government Licence. Together they give the full picture finance variance reporting needs in one source: a budget, an actual, multiple years, and multiple departments - roughly **CAD 8.6 billion** of planned capital across service categories, business units, and fiscal years. Real public money, real structure, reproducible by anyone without an NDA.
+The City of Vancouver Open Data portal publishes its capital project budget and multi-year capital plan as CSVs under the Open Government Licence. Together they give the full picture finance variance reporting needs in one source: a budget, an actual, multiple years, and multiple departments, across service categories, business units, and fiscal years. Real public money, real structure, reproducible by anyone without an NDA.
 
 Honest framing: Vancouver does not publish a per-project actual-spend ledger, so "Actual" is documented as an approved-budget-for-an-elapsed-year proxy, not an audited spend figure. A finance reviewer should see that stated, not buried. The pipeline is test-covered - the modelled fact total reconciles to an independently re-parsed control total.
 
