@@ -49,7 +49,7 @@ This project deliberately exercises the three hardest Power BI surfaces:
 
 ## Results so far
 
-- ~CAD 8.6B of City of Vancouver capital budget modelled across ~2,000 project-by-scenario-by-period rows, reconciled to source by an automated test.
+- City of Vancouver capital budget modelled across ~2,000 project-by-scenario-by-period rows, reconciled to source by an automated test.
 - All four IBCS scenarios derived from the real columns; 120 cost centers across 13 business units and 9 fiscal years.
 - 9 Deneb specs; pipeline + spec checks pass with pytest. The charts on the portfolio page are rendered from those specs against the real data via a small Python renderer.
 - Honest limitation, stated not hidden: the City source has no single fiscal year carrying both an Actual and a Plan, so the like-for-like comparison shown is year-over-year (2025 Actual vs 2026 Plan), not a same-period Actual-vs-Plan variance.
